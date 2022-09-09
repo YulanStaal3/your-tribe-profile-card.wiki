@@ -1,6 +1,6 @@
 Dit was mijn aller eerset schets van mijn visitekaartje.
 
-[IMG_3547](https://user-images.githubusercontent.com/112861488/189318037-d3bf0e4f-3654-44f3-8cff-b4677f7978eb.jpeg)
+![IMG_3547](https://user-images.githubusercontent.com/112861488/189318037-d3bf0e4f-3654-44f3-8cff-b4677f7978eb.jpeg)
 
 Een dag later kregen we een workshop over CSS Basics, hierbij heb ik onder andere de CSS selectoren 'div' en '*' geleerd.
 Ook heb ik geleerd hoe ik met CSS de lettertype kan veranderen, namelijk met {font-family:"lettertype"}. Ook kan ik nu met CSS de lettergrootte aanpassen --> {font-size:large}. 
