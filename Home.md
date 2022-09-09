@@ -7,9 +7,8 @@ Ook heb ik geleerd hoe ik met CSS de lettertype kan veranderen, namelijk met {fo
 
 Ik heb hier breakdownschetsen bij gemaakt:
 
-![IMG_3546](https://user-images.githubusercontent.c
+![IMG_3546](https://user-images.githubusercontent.com/112861488/189321112-4a886242-b051-4cd3-827e-35aed3a83c8e.jpeg)
 ![IMG_3548](https://user-images.githubusercontent.com/112861488/189321166-92375d67-390d-4e0a-9812-ad2239e6347f.jpeg)
-om/112861488/189321112-4a886242-b051-4cd3-827e-35aed3a83c8e.jpeg)
 
 Ik heb geleerd over visuele hiërarchie en heb dit toegepast op mijn ontwerp:
 ![IMG_3549](https://user-images.githubusercontent.com/112861488/189321491-0b6fbd7d-c74d-406d-aa33-e7aaaa756f70.jpeg)
